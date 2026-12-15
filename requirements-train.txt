@@ -1,0 +1,17 @@
+# Окружение экспериментов с CUDA 13
+--extra-index-url https://download.pytorch.org/whl/cu130
+-r requirements.txt
+
+transformers==5.17.0        # только чтобы загрузить учителя e5 (дистилляция, базовая линия)
+safetensors==0.8.0
+
+# --- Данные ---
+numpy==2.5.1
+pandas==3.0.5
+openpyxl==3.1.5             # dataset_full.xlsx
+osmium==4.3.1               # чтение .osm.pbf (выгрузка OpenStreetMap)
+pyarrow==25.0.1             # parquet для корпусов
+
+# --- Измерение ---
+scikit-learn==1.9.0         # StratifiedGroupKFold, метрики
+scipy==1.18.0               # парный критерий Стьюдента

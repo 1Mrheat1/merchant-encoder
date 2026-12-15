@@ -1,0 +1,71 @@
+{
+  "folds": 5,
+  "seed": 42,
+  "variants": [
+    {
+      "name": "clean",
+      "spec": "runs\\contr_clean\\export",
+      "config": {
+        "lr_encoder": 0.0001,
+        "lr_head": 0.001,
+        "epochs": 8,
+        "patience": 2,
+        "batch": 16,
+        "freeze": false,
+        "dropout": 0.3,
+        "max_grad_norm": 1.0
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "correct": 217,
+          "total": 292,
+          "accuracy": 74.31506849315069,
+          "macro_f1": 0.7445193392920556
+        },
+        {
+          "fold": 2,
+          "correct": 169,
+          "total": 269,
+          "accuracy": 62.825278810408925,
+          "macro_f1": 0.6328154918721028
+        },
+        {
+          "fold": 3,
+          "correct": 160,
+          "total": 268,
+          "accuracy": 59.701492537313435,
+          "macro_f1": 0.6209271257271358
+        },
+        {
+          "fold": 4,
+          "correct": 173,
+          "total": 268,
+          "accuracy": 64.55223880597015,
+          "macro_f1": 0.6767390302041207
+        },
+        {
+          "fold": 5,
+          "correct": 170,
+          "total": 268,
+          "accuracy": 63.43283582089552,
+          "macro_f1": 0.6469222264200949
+        }
+      ],
+      "accuracies": [
+        74.31506849315069,
+        62.825278810408925,
+        59.701492537313435,
+        64.55223880597015,
+        63.43283582089552
+      ],
+      "correct": 889,
+      "checked": 1365,
+      "accuracy": 65.12820512820512,
+      "macro_f1": 0.6643846427031019,
+      "sem": 2.4720901737956678
+    }
+  ],
+  "comparisons": [],
+  "seconds": 21.548824787139893
+}

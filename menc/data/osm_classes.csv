@@ -1,0 +1,175 @@
+key,value,category
+shop,supermarket,Супермаркеты
+shop,convenience,Супермаркеты
+shop,grocery,Супермаркеты
+shop,alcohol,Супермаркеты
+shop,wine,Супермаркеты
+shop,beverages,Супермаркеты
+shop,butcher,Супермаркеты
+shop,bakery,Супермаркеты
+shop,pastry,Супермаркеты
+shop,greengrocer,Супермаркеты
+shop,seafood,Супермаркеты
+shop,confectionery,Супермаркеты
+shop,deli,Супермаркеты
+shop,dairy,Супермаркеты
+shop,frozen_food,Супермаркеты
+shop,health_food,Супермаркеты
+shop,coffee,Супермаркеты
+shop,tea,Супермаркеты
+shop,variety_store,Супермаркеты
+shop,food,Супермаркеты
+amenity,marketplace,Супермаркеты
+amenity,cafe,"Кафе, рестораны, фастфуд"
+amenity,restaurant,"Кафе, рестораны, фастфуд"
+amenity,fast_food,"Кафе, рестораны, фастфуд"
+amenity,bar,"Кафе, рестораны, фастфуд"
+amenity,pub,"Кафе, рестораны, фастфуд"
+amenity,food_court,"Кафе, рестораны, фастфуд"
+amenity,ice_cream,"Кафе, рестораны, фастфуд"
+amenity,biergarten,"Кафе, рестораны, фастфуд"
+shop,clothes,Одежда и обувь
+shop,shoes,Одежда и обувь
+shop,boutique,Одежда и обувь
+shop,fashion,Одежда и обувь
+shop,bag,Одежда и обувь
+shop,underwear,Одежда и обувь
+shop,fabric,Одежда и обувь
+shop,jewelry,Одежда и обувь
+shop,watches,Одежда и обувь
+shop,baby_goods,Одежда и обувь
+shop,second_hand,Одежда и обувь
+shop,doityourself,Товары для дома
+shop,hardware,Товары для дома
+shop,furniture,Товары для дома
+shop,houseware,Товары для дома
+shop,interior_decoration,Товары для дома
+shop,kitchen,Товары для дома
+shop,bed,Товары для дома
+shop,curtain,Товары для дома
+shop,lighting,Товары для дома
+shop,paint,Товары для дома
+shop,flooring,Товары для дома
+shop,doors,Товары для дома
+shop,tiles,Товары для дома
+shop,bathroom_furnishing,Товары для дома
+shop,florist,Товары для дома
+shop,garden_centre,Товары для дома
+shop,power_tools,Товары для дома
+shop,electronics,Товары для дома
+shop,appliance,Товары для дома
+shop,computer,Товары для дома
+shop,hifi,Товары для дома
+shop,pet,Товары для дома
+shop,toys,Товары для дома
+shop,gift,Товары для дома
+shop,stationery,Товары для дома
+shop,books,Товары для дома
+shop,department_store,Товары для дома
+shop,household_linen,Товары для дома
+shop,craft,Товары для дома
+shop,art,Товары для дома
+shop,photo,Товары для дома
+shop,music,Товары для дома
+shop,video_games,Товары для дома
+amenity,pharmacy,Медицинские услуги
+amenity,clinic,Медицинские услуги
+amenity,doctors,Медицинские услуги
+amenity,dentist,Медицинские услуги
+amenity,hospital,Медицинские услуги
+amenity,veterinary,Медицинские услуги
+shop,chemist,Медицинские услуги
+shop,optician,Медицинские услуги
+shop,medical_supply,Медицинские услуги
+shop,hearing_aids,Медицинские услуги
+healthcare,*,Медицинские услуги
+shop,beauty,Красота
+shop,hairdresser,Красота
+shop,cosmetics,Красота
+shop,perfumery,Красота
+shop,massage,Красота
+shop,tattoo,Красота
+leisure,sauna,Красота
+amenity,fuel,Транспорт
+amenity,charging_station,Транспорт
+amenity,car_wash,Транспорт
+amenity,parking,Транспорт
+amenity,bus_station,Транспорт
+amenity,taxi,Транспорт
+amenity,car_rental,Транспорт
+amenity,driving_school,Транспорт
+shop,car_repair,Транспорт
+shop,car_parts,Транспорт
+shop,tyres,Транспорт
+shop,car,Транспорт
+shop,motorcycle,Транспорт
+tourism,attraction,Отдых и развлечения
+tourism,museum,Отдых и развлечения
+tourism,gallery,Отдых и развлечения
+tourism,zoo,Отдых и развлечения
+tourism,theme_park,Отдых и развлечения
+tourism,aquarium,Отдых и развлечения
+amenity,cinema,Отдых и развлечения
+amenity,theatre,Отдых и развлечения
+amenity,arts_centre,Отдых и развлечения
+amenity,nightclub,Отдых и развлечения
+amenity,events_venue,Отдых и развлечения
+amenity,planetarium,Отдых и развлечения
+leisure,amusement_arcade,Отдых и развлечения
+leisure,bowling_alley,Отдых и развлечения
+leisure,escape_game,Отдых и развлечения
+leisure,water_park,Отдых и развлечения
+leisure,trampoline_park,Отдых и развлечения
+leisure,miniature_golf,Отдых и развлечения
+leisure,ice_rink,Отдых и развлечения
+leisure,fitness_centre,Спорт и фитнес
+leisure,sports_centre,Спорт и фитнес
+leisure,stadium,Спорт и фитнес
+leisure,swimming_pool,Спорт и фитнес
+leisure,dance,Спорт и фитнес
+leisure,sports_hall,Спорт и фитнес
+leisure,horse_riding,Спорт и фитнес
+shop,sports,Спорт и фитнес
+shop,bicycle,Спорт и фитнес
+shop,fishing,Спорт и фитнес
+shop,outdoor,Спорт и фитнес
+amenity,school,Образование
+amenity,kindergarten,Образование
+amenity,college,Образование
+amenity,university,Образование
+amenity,training,Образование
+amenity,language_school,Образование
+amenity,music_school,Образование
+amenity,dancing_school,Образование
+amenity,childcare,Образование
+amenity,prep_school,Образование
+tourism,hotel,Путешествия
+tourism,hostel,Путешествия
+tourism,guest_house,Путешествия
+tourism,motel,Путешествия
+tourism,apartment,Путешествия
+tourism,chalet,Путешествия
+tourism,camp_site,Путешествия
+tourism,caravan_site,Путешествия
+leisure,resort,Путешествия
+shop,travel_agency,Путешествия
+office,travel_agent,Путешествия
+shop,tobacco,Табак и вейпы
+shop,e-cigarette,Табак и вейпы
+shop,vape,Табак и вейпы
+amenity,hookah_lounge,Табак и вейпы
+shop,outpost,Маркетплейсы
+amenity,parcel_locker,Маркетплейсы
+office,logistics,Доставка
+office,courier,Доставка
+amenity,post_office,Доставка
+shop,mobile_phone,Подписки
+office,telecommunication,Подписки
+office,it,Подписки
+office,government,Гос платежи и налоги
+amenity,townhall,Гос платежи и налоги
+amenity,courthouse,Гос платежи и налоги
+office,tax,Гос платежи и налоги
+office,property_management,ЖКХ
+office,energy_supplier,ЖКХ
+office,water_utility,ЖКХ

@@ -1,0 +1,71 @@
+{
+  "folds": 5,
+  "seed": 42,
+  "variants": [
+    {
+      "name": "e5",
+      "spec": "e5:contrastive",
+      "config": {
+        "lr_encoder": 2e-05,
+        "lr_head": 0.001,
+        "epochs": 8,
+        "patience": 2,
+        "batch": 16,
+        "freeze": false,
+        "dropout": 0.3,
+        "max_grad_norm": 1.0
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "correct": 167,
+          "total": 292,
+          "accuracy": 57.19178082191781,
+          "macro_f1": 0.5378659717740099
+        },
+        {
+          "fold": 2,
+          "correct": 149,
+          "total": 269,
+          "accuracy": 55.39033457249071,
+          "macro_f1": 0.5576997970931937
+        },
+        {
+          "fold": 3,
+          "correct": 141,
+          "total": 268,
+          "accuracy": 52.61194029850746,
+          "macro_f1": 0.5557868101815864
+        },
+        {
+          "fold": 4,
+          "correct": 143,
+          "total": 268,
+          "accuracy": 53.35820895522388,
+          "macro_f1": 0.5276664738469901
+        },
+        {
+          "fold": 5,
+          "correct": 158,
+          "total": 268,
+          "accuracy": 58.95522388059702,
+          "macro_f1": 0.6625112986713436
+        }
+      ],
+      "accuracies": [
+        57.19178082191781,
+        55.39033457249071,
+        52.61194029850746,
+        53.35820895522388,
+        58.95522388059702
+      ],
+      "correct": 758,
+      "checked": 1365,
+      "accuracy": 55.53113553113553,
+      "macro_f1": 0.5683060703134247,
+      "sem": 1.177728054851871
+    }
+  ],
+  "comparisons": [],
+  "seconds": 89.61412405967712
+}

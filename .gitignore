@@ -1,0 +1,27 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.obsidian/
+.env
+.env.*
+Thumbs.db
+.DS_Store
+
+# Локальные данные, веса и результаты отдельных запусков
+/data/
+/models/
+/runs/
+/releases/
+*.pt
+*.safetensors
+*.pbf
+*.parquet
+*.npy
+*.xlsx
+*.zip
+*.csv
+!menc/data/osm_classes.csv

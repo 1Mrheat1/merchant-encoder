@@ -1,0 +1,74 @@
+{
+  "folds": 5,
+  "seed": 42,
+  "variants": [
+    {
+      "name": "proto",
+      "spec": "runs\\contr_clean\\export",
+      "config": {
+        "lr_encoder": 2e-05,
+        "lr_head": 0.001,
+        "epochs": 8,
+        "patience": 2,
+        "batch": 16,
+        "freeze": true,
+        "dropout": 0.3,
+        "max_grad_norm": 1.0,
+        "seeds": 1,
+        "head": "proto",
+        "tau": 0.05
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "correct": 218,
+          "total": 292,
+          "accuracy": 74.65753424657534,
+          "macro_f1": 0.694342528555816
+        },
+        {
+          "fold": 2,
+          "correct": 185,
+          "total": 269,
+          "accuracy": 68.77323420074349,
+          "macro_f1": 0.6880699450189631
+        },
+        {
+          "fold": 3,
+          "correct": 154,
+          "total": 268,
+          "accuracy": 57.46268656716418,
+          "macro_f1": 0.6054172216575748
+        },
+        {
+          "fold": 4,
+          "correct": 173,
+          "total": 268,
+          "accuracy": 64.55223880597015,
+          "macro_f1": 0.6726256149743107
+        },
+        {
+          "fold": 5,
+          "correct": 156,
+          "total": 268,
+          "accuracy": 58.208955223880594,
+          "macro_f1": 0.6032317566386695
+        }
+      ],
+      "accuracies": [
+        74.65753424657534,
+        68.77323420074349,
+        57.46268656716418,
+        64.55223880597015,
+        58.208955223880594
+      ],
+      "correct": 886,
+      "checked": 1365,
+      "accuracy": 64.9084249084249,
+      "macro_f1": 0.6527374133690669,
+      "sem": 3.2424770102623586
+    }
+  ],
+  "comparisons": [],
+  "seconds": 2.673081874847412
+}
